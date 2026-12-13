@@ -1,0 +1,157 @@
+---
+layout: global
+---
+<section class="mckl-profile rounded-3 p-3 p-sm-4 mb-4 mb-md-5" aria-labelledby="mckl-name">
+    <div class="d-flex flex-column flex-sm-row align-items-start gap-3 gap-sm-4">   
+                
+        <img class="mckl-avatar rounded-3 flex-shrink-0" 
+            src="https://Laim.scot/static/media/me/2025.jpg" 
+            width="96" height="96" 
+            alt="Profile photo placeholder">
+
+        <div class="flex-grow-1">
+            <h1 id="mckl-name" class="h3 mb-1">
+                Laim McKenzie
+            </h1>
+            <p class="small text-body-secondary mb-3">
+                Scotland &middot; IT Asset Management Consultant &middot; Software development
+            </p>
+            <p class="mb-2">
+                Hi, I'm Laim. I work in IT Asset Management and spend a fair bit of my spare time making things, mostly in C# and .NET.
+            </p>
+            <p class="mb-0">
+                This is my little corner of the internet. Somewhere to write about software, self-hosting, games, things 
+                I've built and whatever else I feel like yapping about.  Basically Twitter, but a bit more professional.
+            </p>
+            <p>
+                If you want, you can <a href="mailto:{{ site.email }}">email me</a>.
+            </p>
+        </div>
+                
+    </div>
+</section>
+
+<div class="row g-4 g-lg-5">
+    <div class="col-lg-7 mckl-column">
+        <section aria-labelledby="mckl-blog-heading">
+            <div class="d-flex justify-content-between align-items-baseline gap-3 mb-2">
+                <h2 id="mckl-blog-heading" class="h5 mb-0">
+                    Recent posts
+                </h2>
+                <a class="mckl-link small text-nowrap" href="/blog/">
+                    All posts
+                </a>
+            </div>
+
+            <!-- Jekyll: replace these articles with a loop over site.posts, limited to 5. -->
+            <div class="mckl-post-list">
+                {% for post in site.posts limit: 5 %}
+                <article class="mckl-post py-3">
+                   <h3 class="h6 mb-1">
+                        <a class="mckl-entry-link" href="{{ site.url }}{{ post.url }}">
+                            {{ post.title }}
+                        </a>
+                    </h3>
+                    <p class="small text-body-secondary mb-1">
+                        <time datetime="{{ post.date }}">{{ post.date | date_to_string }}</time>
+                        &middot; 
+                        <a class="mckl-entry-link" href="/category/{{ post.category | slugify  }}">
+                            {{ post.category }}
+                        </a>
+                    </p>
+                    <p class="text-body-secondary small mb-0">
+                        {{ post.description | strip_html | truncate: 140 }}
+                    </p>
+                </article>
+                {% endfor %}
+            </div>
+        </section>
+    </div>
+
+    <div class="col-lg-5 mckl-column">
+        <section class="mb-4 mb-lg-5" aria-labelledby="mckl-projects-heading">
+            <div class="d-flex justify-content-between align-items-baseline gap-3 mb-2">
+                <h2 id="mckl-projects-heading" class="h5 mb-0">
+                    Projects
+                </h2>
+                <a class="small mckl-link text-nowrap" href="/projects/">
+                    All projects
+                </a>
+            </div>
+
+            <div class="mckl-panel rounded-3 px-3">          
+                {% assign sortedprojects = site.projects | sort: "initial-release" | reverse %}
+                {% for project in sortedprojects limit: 3 %}
+                <article class="mckl-project py-3">
+                    <h3 class="h6 mb-1">
+                        <a class="mckl-entry-link" href="{{ site.url }}{{ project.url }}">
+                            {{ project.title }}
+                        </a>
+                    </h3>
+                    <p class="small text-body-secondary mb-2">
+                        Bus, ferry and train connections for the Isle of Cumbrae.
+                    </p>
+                    {% if project.language %}
+                    <p class="small text-body-secondary mb-0">
+                       {{ project.language }}
+                    </p>
+                    {% endif %}
+                </article>
+                {% endfor %}
+            </div>
+        </section>
+
+                <section aria-labelledby="mckl-elsewhere-heading">
+                    <h2 id="mckl-elsewhere-heading" class="h5 mb-2">
+                        Elsewhere
+                    </h2>
+
+                    <div class="mckl-elsewhere">
+                        <a class="mckl-elsewhere-link d-flex justify-content-between align-items-center gap-3 py-2" href="https://gaming.Laim.scot/">
+                            <span>
+                                What I'm playing
+                            </span>
+                            <span class="small text-body-secondary" aria-hidden="true">
+                                GLS &nearr;
+                            </span>
+                        </a>
+
+                        <a class="mckl-elsewhere-link d-flex justify-content-between align-items-center gap-3 py-2" href="https://watching.Laim.scot/">
+                            <span>
+                                What I'm watching
+                            </span>
+                            <span class="small text-body-secondary" aria-hidden="true">
+                                WLS &nearr;
+                            </span>
+                        </a>
+
+                        <a class="mckl-elsewhere-link d-flex justify-content-between align-items-center gap-3 py-2" href="https://last.fm/user/laim">
+                            <span>
+                                What I'm listening to
+                            </span>
+                            <span class="small text-body-secondary" aria-hidden="true">
+                                last.fm &nearr;
+                            </span>
+                        </a>
+
+                        <a class="mckl-elsewhere-link d-flex justify-content-between align-items-center gap-3 py-2" href="https://github.com/laim">
+                            <span>
+                                What I'm making
+                            </span>
+                            <span class="small text-body-secondary" aria-hidden="true">
+                                GitHub &nearr;
+                            </span>
+                        </a>
+                        
+                        <!-- <a class="mckl-elsewhere-link d-flex justify-content-between align-items-center gap-3 py-2" href="/me/">
+                            <span>
+                                A bit more about me
+                            </span>
+                            <span class="text-body-secondary" aria-hidden="true">
+                                &rarr;
+                            </span>
+                        </a> -->
+                    </div>
+                </section>
+            </div>
+        </div>

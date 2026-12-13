@@ -1,0 +1,423 @@
+/* Font Import - TikTok Sans */
+@import url('https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+body {
+    font-family: "TikTok Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "slnt" 0, "wdth" 100;
+}
+
+/* Theme */
+.mckl-site {
+    --mckl-background: #2b3035;
+    --mckl-surface: rgba(255, 255, 255, .035);
+    --mckl-text: #dee2e6;
+    --mckl-muted: #adb5bd;
+    --mckl-border: #495057;
+    --mckl-border-faint: var(--mckl-surface);
+    --mckl-link: #FFFFFF;
+    --mckl-link-hover: #FDDA0D;
+    --mckl-content-width: 1040px;
+
+    /* --bs-body-bg: var(--mckl-background); */
+    --bs-body-color: var(--mckl-text);
+    --bs-secondary-color: var(--mckl-muted);
+    --bs-tertiary-bg: var(--mckl-surface);
+    --bs-border-color: var(--mckl-border);
+    --bs-link-color-rgb: 139, 185, 254;
+    --bs-link-hover-color-rgb: 169, 204, 255;
+
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+    line-height: 1.6;
+}
+
+.mckl-container {
+    max-width: var(--mckl-content-width);
+}
+
+.mckl-site a {
+    text-underline-offset: 0.2em;
+}
+
+.mckl-site a:focus-visible,
+.mckl-site [tabindex="0"]:focus-visible {
+    outline: 2px solid var(--mckl-link);
+    outline-offset: 3px;
+}
+
+.mckl-skip-link {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 1030;
+    padding: 0.5rem 1rem;
+    background-color: var(--mckl-surface);
+    color: var(--mckl-text);
+}
+
+/* Layout */
+.mckl-header {
+    border-bottom: 1px solid var(--mckl-border-faint);
+}
+
+.mckl-header .navbar-brand {
+    color: var(--mckl-text);
+    letter-spacing: -0.025em;
+}
+
+.mckl-header .nav-link {
+    color: var(--mckl-link);
+}
+
+.mckl-header .nav-link:hover,
+.mckl-header .nav-link.active {
+    color: var(--mckl-link-hover);
+}
+
+.mckl-header .nav-link.active {
+    font-weight: 600;
+}
+
+.mckl-footer {
+    border-top: 1px solid var(--mckl-border);
+}
+
+.mckl-column {
+    min-width: 0;
+}
+
+/* Profile and homepage */
+.mckl-profile,
+.mckl-panel {
+    background-color: var(--mckl-surface);
+}
+
+.mckl-profile p:not(.small) {
+    max-width: 75ch;
+}
+
+.mckl-avatar {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+}
+
+.mckl-post-list,
+.mckl-elsewhere,
+.mckl-project-list {
+    border-top: 1px solid var(--mckl-border);
+}
+
+.mckl-post + .mckl-post,
+.mckl-project + .mckl-project,
+.mckl-elsewhere-link + .mckl-elsewhere-link {
+    border-top: 1px solid var(--mckl-border);
+}
+
+.mckl-link,
+.mckl-content a
+{
+    color: var(--mckl-text);
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+.mckl-entry-link,
+.mckl-elsewhere-link {
+    color: var(--mckl-text);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.mckl-link:hover,
+.mckl-entry-link:hover,
+.mckl-elsewhere-link:hover,
+.mckl-content a:hover {
+    color: var(--mckl-link-hover);
+    text-decoration: none;
+}
+
+.mckl-elsewhere-link > span:last-child {
+    flex-shrink: 0;
+}
+
+/* Jekyll post and page content */
+.mckl-content {
+    min-width: 0;
+    max-width: 80ch;
+    overflow-wrap: anywhere;
+    line-height: 1.7;
+}
+
+.mckl-post-content {
+    max-width: none;
+}
+
+.mckl-post-content h1,
+.mckl-post-content h2,
+.mckl-post-content h3,
+.mckl-post-content h4,
+.mckl-post-content h5 {
+    color: var(--mckl-link-hover);
+    font-size: calc(1.275rem + .3vw);
+}
+
+.mckl-content h2,
+.mckl-content h3,
+.mckl-content h4,
+.mckl-content h5,
+.mckl-content h6 {
+    margin-top: 1.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.mckl-content img,
+.mckl-content video,
+.mckl-content iframe {
+    max-width: 100%;
+}
+
+.mckl-content img,
+.mckl-content video {
+    height: auto;
+    border-radius: var(--bs-border-radius);
+}
+
+.mckl-content iframe {
+    border: 0;
+}
+
+.mckl-content pre {
+    max-width: 100%;
+    padding: 1rem;
+    background-color: var(--mckl-surface);
+    border-radius: var(--bs-border-radius);
+    overflow-x: auto;
+    overflow-wrap: normal;
+    white-space: pre;
+}
+
+.mckl-content pre code {
+    color: inherit;
+    white-space: inherit;
+}
+
+.mckl-content pre,
+.mckl-post-content pre {
+    font-family: var(--bs-font-monospace);
+    font-size: 0.875em;
+}
+
+.mckl-content .highlight,
+.mckl-post-content .highlight {
+    margin: 1rem 0;
+    overflow-x: auto;
+    background-color: var(--mckl-surface);
+    border-radius: var(--bs-border-radius);
+}
+
+.mckl-content .highlight pre,
+.mckl-post-content .highlight pre {
+    margin: 0;
+}
+
+/* Rouge syntax highlighting */
+.highlight .c,
+.highlight .c1,
+.highlight .cm,
+.highlight .cp,
+.highlight .cs,
+.highlight .gh,
+.highlight .gu {
+    color: #8b949e;
+    font-style: italic;
+}
+
+.highlight .err {
+    color: #f85149;
+}
+
+.highlight .k,
+.highlight .kc,
+.highlight .kd,
+.highlight .kn,
+.highlight .kp,
+.highlight .kr,
+.highlight .kt,
+.highlight .o,
+.highlight .ow {
+    color: #ff7b72;
+}
+
+.highlight .na,
+.highlight .nb,
+.highlight .nc,
+.highlight .nf,
+.highlight .nn,
+.highlight .no,
+.highlight .nv,
+.highlight .vc,
+.highlight .vg,
+.highlight .vi {
+    color: #d2a8ff;
+}
+
+.highlight .m,
+.highlight .mb,
+.highlight .mf,
+.highlight .mh,
+.highlight .mi,
+.highlight .mo,
+.highlight .il {
+    color: #79c0ff;
+}
+
+.highlight .s,
+.highlight .s1,
+.highlight .s2,
+.highlight .sb,
+.highlight .sc,
+.highlight .sd,
+.highlight .se,
+.highlight .sh,
+.highlight .si,
+.highlight .sr,
+.highlight .ss,
+.highlight .sx {
+    color: #a5d6ff;
+}
+
+.highlight .nt,
+.highlight .nd,
+.highlight .ne,
+.highlight .py {
+    color: #ffa657;
+}
+
+.mckl-content :not(pre) > code {
+    padding: 0.1rem 0.3rem;
+    background-color: var(--mckl-surface);
+    color: var(--mckl-text);
+    border-radius: var(--bs-border-radius-sm);
+}
+
+.mckl-content blockquote {
+    margin: 1rem 0;
+    padding: 1rem;
+    background-color: var(--mckl-surface);
+    border-radius: var(--bs-border-radius);
+    border-color: var(--mckl-border);
+    color: var(--mckl-muted);
+}
+
+.mckl-content blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+/* Existing Jekyll tables, with or without Bootstrap's .table class */
+.mckl-table {
+    --bs-table-color: var(--mckl-text);
+    --bs-table-bg: transparent;
+    --bs-table-border-color: rgba(255, 255, 255, .09);
+    --bs-table-striped-bg: rgba(255, 255, 255, .025);
+    --bs-table-striped-color: var(--mckl-text);
+    --bs-table-hover-bg: rgba(255, 255, 255, .055);
+    --bs-table-hover-color: var(--mckl-text);
+
+    width: 100%;
+    margin-bottom: 1rem;
+    border: 1px solid var(--mckl-border);
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: var(--bs-border-radius-lg);
+    overflow: hidden;
+    color: var(--bs-table-color);
+    font-size: 0.9375rem;
+    text-align: left;
+}
+
+.mckl-table > :not(caption) > * > * {
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-bottom: 1px solid var(--bs-table-border-color);
+    background-color: transparent;
+    color: var(--bs-table-color);
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.mckl-table > tbody > tr:nth-of-type(even) > * {
+    background-color: var(--bs-table-striped-bg);
+}
+
+.mckl-table > tbody > tr:hover > * {
+    background-color: var(--bs-table-hover-bg);
+    color: var(--bs-table-hover-color);
+}
+
+.mckl-table thead th {
+    background-color: rgba(255, 255, 255, .055);
+    font-weight: 600;
+    color: var(--mckl-text);
+    border-bottom-color: var(--mckl-border);
+}
+
+.mckl-table > :last-child > tr:last-child > * {
+    border-bottom: 0;
+}
+
+.mckl-table caption {
+    color: var(--mckl-muted);
+}
+
+/* Bare Markdown tables retain their normal layout on larger screens.
+   A .table-responsive wrapper is preferred for HTML tables. */
+@media (max-width: 767.98px) {
+    .mckl-table:not(.table-responsive > .mckl-table) {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .mckl-table th,
+    .mckl-table td {
+        min-width: 8rem;
+        overflow-wrap: normal;
+    }
+}
+
+.mckl-content .table-responsive {
+    margin-bottom: 1rem;
+}
+
+.mckl-content .table-responsive .mckl-table {
+    margin-bottom: 0;
+}
+
+@media (max-width: 575.98px) {
+    .mckl-avatar {
+        width: 72px;
+        height: 72px;
+    }
+
+    .mckl-table th,
+    .mckl-table td {
+        padding: 0.65rem 0.8rem;
+    }
+
+}

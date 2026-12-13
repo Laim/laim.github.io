@@ -1,24 +1,16 @@
-<footer class="container-custom">
-  <div class="footer-inner">
-    <div class="footer-flag" aria-hidden="true">
-      <span class="saltire">
-        <img src="{{ site.url }}/assets/site-images/scotland-flag.png" height="32" />
-      </span>
+<footer class="mckl-footer mt-4 py-3">
+    <div class="container mckl-container d-flex flex-column flex-sm-row justify-content-between gap-2 small text-body-secondary">
+        <span>
+            Made in Scotland by Laim McKenzie
+        </span>
+        <span>
+            <span id="start-year" title="[]"></span>–<span id="current-year" title="[]"></span>
+        </span>
+        <a href="https://github.com/laim/laim.github.io" class="link-secondary">
+            Source on GitHub &nearr;
+        </a>
     </div>
-
-    <p class="footer-copy">
-      &copy; <span id="start-year" title="[]"></span>–<span id="current-year" title="[]"></span>
-      &nbsp;&bullet;&nbsp; Made in Scotland
-    </p>
-    <p class="footer-copy">
-      <a href="{{ site.url }}/contact" class="footer-contact">Contact Me</a> &nbsp;&bullet;&nbsp; <a href="https://github.com/laim/laim.github.io" class="footer-contact">Source on GitHub!</a>
-    </p>
-  </div>
 </footer>
-
-{% if page.layout == "socials" %}
-<script src="{{ site.url }}/assets/js/social-search.js"></script>
-{% endif %}
 
 <script src="{{ site.url }}/assets/js/site.js"></script>
 <script src="{{ site.url }}/assets/js/lib/bootstrap.bundle.min.js"></script>

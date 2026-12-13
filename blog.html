@@ -1,0 +1,118 @@
+---
+layout: global
+---
+<div class="row g-4 g-lg-5">
+            <div class="col-lg-7 mckl-column">
+                <section aria-labelledby="mckl-blog-heading">
+                    <div class="d-flex justify-content-between align-items-baseline gap-3 mb-2">
+                        <h2 id="mckl-blog-heading" class="h5 mb-0">
+                            Posts
+                        </h2>
+                    </div>
+
+                    <!-- Jekyll: group posts by year while keeping the existing post cards. -->
+                    <div id="mckl-post-list" class="mckl-post-list">
+                        {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+                        {% for year in posts_by_year %}
+                        <section class="mckl-post-year" data-post-year aria-labelledby="blog-year-{{ year.name }}">
+                        
+                            <h2 class="h5 mt-2 mb-2" style="color: var(--mckl-link-hover)" id="blog-year-{{ year.name }}">
+                                From {{ year.name }}
+                            </h2>
+                            
+                            {% for post in year.items %}
+                            <article class="mckl-post py-3" data-searchable-post>
+                                <h3 class="h6 mb-1">
+                                    <a class="mckl-entry-link" href="{{ site.url }}{{ post.url }}">
+                                        {{ post.title }}
+                                    </a>
+                                </h3>
+                                <p class="small text-body-secondary mb-1">
+                                    <time datetime="{{ post.date }}">{{ post.date | date_to_string }}</time>
+                                    &middot; 
+                                    <a class="mckl-entry-link" href="/category/{{ post.category | downcase }}">
+                                        {{ post.category }}
+                                    </a>
+                                </p>
+                                <p class="text-body-secondary small mb-0">
+                                    {{ post.description | strip_html | truncate: 140 }}
+                                </p>
+                            </article>
+                            {% endfor %}
+                        
+                        </section>
+                        {% endfor %}
+                    </div>
+                </section>
+            </div>
+
+            <div class="col-lg-5 mckl-column">
+                <section aria-label="Search posts">
+                    <form id="mckl-post-search-form" role="search">
+                        <label class="visually-hidden" for="mckl-post-search">Search posts</label>
+                        <input id="mckl-post-search" type="search" class="form-control form-control-sm mb-2" placeholder="Search Posts" autocomplete="off" aria-controls="mckl-post-list" aria-describedby="mckl-post-search-status">
+                        <p id="mckl-post-search-status" class="small text-body-secondary mb-3" aria-live="polite"></p>
+                    </form>
+                </section>
+
+                <section aria-labelledby="mckl-categories-heading">
+                    <h2 id="mckl-categories-heading" class="h5 mb-2">
+                        Categories
+                    </h2>
+
+                    <div class="mckl-elsewhere">
+                        {% for category in site.categories %}
+                        <a class="mckl-elsewhere-link d-flex justify-content-between align-items-center gap-3 py-2" href="{{ site.url }}/category/{{ category[0] | slugify }}">
+                            <span>
+                                {{ category[0] }}
+                            </span>
+                            <span class="small text-body-secondary" aria-hidden="true">
+                                &rarr;
+                            </span>
+                        </a>
+                        {% endfor %}
+                    </div>
+                </section>
+            </div>
+        </div>
+
+<script>
+    (() => {
+        const searchInput = document.getElementById("mckl-post-search");
+        const searchForm = document.getElementById("mckl-post-search-form");
+        const postList = document.querySelector(".mckl-post-list");
+        const status = document.getElementById("mckl-post-search-status");
+
+        if (!searchInput || !searchForm || !postList || !status) return;
+
+        searchForm.addEventListener("submit", (event) => event.preventDefault());
+
+        const posts = Array.from(postList.querySelectorAll("[data-searchable-post]"));
+        const yearSections = Array.from(postList.querySelectorAll("[data-post-year]"));
+        const noResults = document.createElement("p");
+        noResults.className = "small text-body-secondary py-3 mb-0";
+        noResults.textContent = "No posts found. Try a different search.";
+        noResults.hidden = true;
+        postList.append(noResults);
+
+        searchInput.addEventListener("input", () => {
+            const query = searchInput.value.trim().toLocaleLowerCase();
+            let visibleCount = 0;
+
+            posts.forEach((post) => {
+                const matches = post.textContent.toLocaleLowerCase().includes(query);
+                post.hidden = !matches;
+                if (matches) visibleCount += 1;
+            });
+
+            yearSections.forEach((section) => {
+                section.hidden = !section.querySelector("[data-searchable-post]:not([hidden])");
+            });
+
+            noResults.hidden = query.length === 0 || visibleCount > 0;
+            status.textContent = query
+                ? `${visibleCount} ${visibleCount === 1 ? "post" : "posts"} found`
+                : "";
+        });
+    })();
+</script>

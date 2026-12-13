@@ -1,65 +1,59 @@
 ---
 layout: global
 ---
-<section class="pb-5 hero-bg">
-    <div class="row align-items-center g-5">
-        <div class="col-md-7">
-            <h1 class="fw-bold display-5 mb-3">
-                <span class="text-accent">Blog :: {{ page.title }}</span>
-            </h1>
+<div class="row g-4 g-lg-5">
+            <div class="col-lg-7 mckl-column">
+                <section aria-labelledby="mckl-blog-heading">
+                    <div class="d-flex justify-content-between align-items-baseline gap-3 mb-2">
+                        <h2 id="mckl-blog-heading" class="h5 mb-0">
+                            {{ page.title }} Posts
+                        </h2>
+                    </div>
 
-            <p class="mb-4">
-                {{ page.description }}
-            </p>
-
-            <div class="d-flex flex-wrap gap-2">
-                    <span class="pill">
-                        <a href="{{ site.url }}/blog">All</a>
-                    </span>
-                {% for cat in site.categories %}
-                    <span class="pill">
-                        <a href="{{ site.url }}/category/{{ cat[0] | slugify }}">{{ cat[0] }}</a>
-                    </span>
-                {% endfor %}
-            </div>
-        </div>
-
-    </div>
-</section>
-
-
-<section id="main-content" class="container-custom py-5">
-    <div class="row g-4">
-
-        {% for post in site.categories[page.category-name] %}
-        <div class="col-md-6 col-lg-4">
-            <a href="{{ post.url }}" class="mckl-card-link">
-                <div class="card border-0 h-100 blog-card">
-                    <img src="{{ site.post-image-url }}{{ post.post-image }}" class="blog-card-img" alt="{{ post.title }}">
-                        <div class="p-4">
-                            <h5 class="fw-semibold mb-3">
-                                {{ post.title }}
-                            </h5>
-
-                            <p class="text-muted small mb-4">
+                    <!-- Jekyll: replace these articles with a loop over site.posts, paginate -->
+                    <div class="mckl-post-list">
+                        {% for post in site.categories[page.category-name] %}
+                        <article class="mckl-post py-3">
+                        <h3 class="h6 mb-1">
+                                <a class="mckl-entry-link" href="{{ site.url }}{{ post.url }}">
+                                    {{ post.title }}
+                                </a>
+                            </h3>
+                            <p class="small text-body-secondary mb-1">
+                                <time datetime="{{ post.date }}">{{ post.date | date_to_string }}</time>
+                                &middot; 
+                                <a class="mckl-entry-link" href="/category/{{ post.category | downcase }}">
+                                    {{ post.category }}
+                                </a>
+                            </p>
+                            <p class="text-body-secondary small mb-0">
                                 {{ post.description | strip_html | truncate: 140 }}
                             </p>
+                        </article>
+                        {% endfor %}
+                    </div>
+                </section>
+            </div>
 
-                            <div class="d-flex flex-wrap gap-2 mb-3">
-                                {% for tag in post.tags %}
-                                <span class="pill">{{ tag }}</span>
-                                {% endfor %}
-                            </div>
+            <div class="col-lg-5 mckl-column">
 
-                            <div class="d-flex justify-content-between align-items-center mt-auto">
-                                <span class="small text-muted">{{ post.date | date_to_string }}</span>
-                            </div>
+                <section aria-labelledby="mckl-categories-heading">
+                    <h2 id="mckl-categories-heading" class="h5 mb-2">
+                        Categories
+                    </h2>
 
-                        </div>
-                </div>
-            </a>
+                    <div class="mckl-elsewhere">
+                        {% for category in site.categories %}
+                        <a class="mckl-elsewhere-link d-flex justify-content-between align-items-center gap-3 py-2" href="{{ site.url }}/category/{{ category[0] | slugify }}">
+                            <span>
+                                {{ category[0] }}
+                            </span>
+                            <span class="small text-body-secondary" aria-hidden="true">
+                                &rarr;
+                            </span>
+                        </a>
+                        {% endfor %}
+                    </div>
+                </section>
+            </div>
         </div>
-        {% endfor %}
-
-    </div>
-</section>

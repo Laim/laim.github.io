@@ -1,60 +1,37 @@
-<nav class="py-4">
-  <div class="container-custom">
+<header class="mckl-header">
+    <nav class="navbar py-3" aria-label="Main navigation">
+        <div class="container mckl-container d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <a class="navbar-brand fw-semibold me-3 mb-0" href="/">
+                laim.scot
+            </a>
 
-    <!-- Mobile Nav -->
-    <div class="d-flex d-md-none justify-content-between align-items-center">
-
-      <div class="text-center">
-        <a style="text-decoration: none; color: inherit;" href="{{ site.url }}/">
-          <img src="{{ site.url }}/assets/site-images/scotland-flag.png" height="32" />
-          <div class="fw-bold">
-              Laim
-          </div>
-        </a>
-      </div>
-
-      <button class="btn btn-outline-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
-        ☰
-      </button>
-    </div>
-
-    <!-- Mobile Nav >> Menu -->
-    <div class="collapse mt-4 d-md-none" id="mobileMenu">
-      <div class="d-flex flex-column gap-2">
-        <a href="{{ site.url }}/" class="pill text-center">Home</a>
-        <a href="{{ site.url }}/blog" class="pill text-center">Blog</a>
-        <a href="{{ site.url }}/projects" class="pill text-center">Projects</a>
-        <a href="{{ site.url }}/me" class="pill text-center">Me</a>
-      </div>
-    </div>
-
-    <!-- DESKTOP -->
-    <div class="d-none d-md-flex justify-content-center align-items-center gap-4">
-
-      <!-- Left -->
-      <div class="d-flex gap-3">
-        <a href="{{ site.url }}/" class="pill">Home</a>
-        <a href="{{ site.url }}/blog" class="pill">Blog</a>
-      </div>
-
-      <!-- Logo -->
-      <div class="text-center mx-4">
-        <a style="text-decoration: none; color: inherit;" href="{{ site.url }}/">
-          <img src="{{ site.url }}/assets/site-images/scotland-flag.png" height="32" />
-          <div class="fw-bold fs-5">
-              Laim
-          </div>
-        </a>
-      </div>
-      
-
-      <!-- Right -->
-      <div class="d-flex gap-3">
-        <a href="{{ site.url }}/projects" class="pill">Projects</a>
-        <a href="{{ site.url }}/me" class="pill">Me</a>
-      </div>
-
-    </div>
-
-  </div>
-</nav>
+            <ul class="navbar-nav flex-row flex-wrap gap-3 gap-sm-4">
+                <li class="nav-item">
+                    <a class="nav-link{% if page.url == '/' or page.url == '/index.html' %} active{% endif %} py-1"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %} href="/">
+                        Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link{% if page.url == '/blog/' or page.url contains '/blog/' or page.url contains '/category/' %} active{% endif %} py-1"{% if page.url == '/blog/' or page.url contains '/blog/' or page.url contains '/category/' %} aria-current="page"{% endif %} href="/blog/">
+                        Blog
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link{% if page.url == '/projects/' or page.url contains '/project/' %} active{% endif %} py-1"{% if page.url == '/projects/' or page.url contains '/project/' %} aria-current="page"{% endif %} href="/projects/">
+                        Projects
+                    </a>
+                </li>
+                <!-- <li class="nav-item">
+                    <a class="nav-link{% if page.url == '/contact/' %} active{% endif %} py-1"{% if page.url == '/contact/' %} aria-current="page"{% endif %} href="/contact/">
+                        Me
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link{% if page.url == '/resume/' %} active{% endif %} py-1"{% if page.url == '/resume/' %} aria-current="page"{% endif %} href="/resume/">
+                        Resume
+                    </a>
+                </li> -->
+            </ul>
+        </div>
+    </nav>
+</header>
