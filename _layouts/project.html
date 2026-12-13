@@ -5,7 +5,7 @@ layout: global
     <div class="col-lg-7 mckl-column">
         <article aria-labelledby="mckl-project-heading">
             <header class="mb-3">
-                <h1 id="mckl-project-heading" class="h5 mb-2">{{ page.title }}</h1>
+                <h1 id="mckl-project-heading" class="h3 mb-2">{{ page.title }}</h1>
                 <div class="d-flex flex-wrap align-items-center gap-2 small text-body-secondary">
                     {% if page.initial-release %}
                     <time datetime="{{ page.initial-release | date: '%Y-%m-%d' }}">{{ page.initial-release | date_to_string }}</time>
@@ -29,7 +29,7 @@ layout: global
                 </div>
             </header>
 
-            <div class="mckl-panel rounded-3 p-3 p-sm-4 mckl-content">
+            <div class="mckl-panel rounded-3 p-3 p-sm-4 mckl-content mckl-project-content">
                 {{ content }}
             </div>
         </article>

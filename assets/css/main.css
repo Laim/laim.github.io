@@ -173,7 +173,18 @@ body {
 .mckl-post-content h2,
 .mckl-post-content h3,
 .mckl-post-content h4,
-.mckl-post-content h5 {
+.mckl-post-content h5,
+.mckl-project-content h1,
+.mckl-project-content h2,
+.mckl-project-content h3,
+.mckl-project-content h4,
+.mckl-project-content h5,
+.mckl-me-content h1,
+.mckl-me-content h2,
+.mckl-me-content h3,
+.mckl-me-content h4,
+.mckl-me-content h5
+{
     color: var(--mckl-link-hover);
     font-size: calc(1.275rem + .3vw);
 }
