@@ -119,7 +119,8 @@ body {
 
 .mckl-post-list,
 .mckl-elsewhere,
-.mckl-project-list {
+.mckl-project-list,
+.mckl-generic-page {
     border-top: 1px solid var(--mckl-border);
 }
 

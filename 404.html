@@ -1,0 +1,27 @@
+---
+layout: global
+
+permalink: /404.html
+title: "Error 404"
+---
+<div class="row g-4 g-lg-5">
+    <div class="col-12">
+        <section aria-labelledby="mckl-error-heading">
+            <div class="d-flex justify-content-between align-items-baseline gap-3 mb-2">
+                <h2 id="mckl-error-heading" class="h5 mb-0">
+                    {{ page.title }}
+                </h2>
+            </div>
+
+            <div id="mckl-error-list" class="mckl-generic-page mb-2">
+                <p>The requested content cannot be found.  Maybe I moved a link?</p>
+
+                <p>The content you're looking for might be under <a class="mckl-link" href="{{ site.url }}/blog">Blog</a> or <a class="mckl-link" href="{{ site.url }}/projects">Projects</a>.</p>
+
+                <p>Alternatively, you can <a class="mckl-link" href="{{ site.url }}/contact">Contact Me</a>.</p>
+
+                <p>In the event it's the contact page that's missing, you can contact me at <strong>{{ site.email }}</strong>.</p>
+            </div>
+        </section>
+    </div>
+</div>
