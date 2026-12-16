@@ -19,7 +19,9 @@ permalink: /projects/
                     <div class="col-md-6 col-lg-4 mt-2">
                         <article class="mckl-panel rounded-3 p-3 h-100">
                             <h3 class="h6 mb-2">
-                                <a class="mckl-entry-link" href="{{ site.url }}{{ project.url }}">{{ project.title }}</a>
+                                <a class="mckl-entry-link" href="{{ site.url }}{{ project.url }}">
+                                    {{ project.title }}
+                                </a>
                             </h3>
 
                             {% if project.description %}
@@ -30,24 +32,36 @@ permalink: /projects/
 
                             <div class="d-flex flex-wrap align-items-center gap-2 small text-body-secondary">
                                 {% if project.initial-release %}
-                                <time datetime="{{ project.initial-release | date: '%Y-%m-%d' }}">{{ project.initial-release | date_to_string }}</time>
+                                <time datetime="{{ project.initial-release | date: '%Y-%m-%d' }}">
+                                    {{ project.initial-release | date_to_string }}
+                                </time>
                                 {% endif %}
 
                                 {% if project.language %}
-                                <span>&middot;</span>
-                                <span>{{ project.language }}</span>
+                                <span>
+                                    &middot;
+                                </span>
+                                <span>
+                                    {{ project.language }}
+                                </span>
                                 {% endif %}
                                 
                                 {% if project.status %}
-                                <span>&middot;</span>
-                                <span>{{ project.status | capitalize }}</span>
+                                <span>
+                                    &middot;
+                                </span>
+                                <span>
+                                    {{ project.status | capitalize | default: "In Development" }}
+                                </span>
                                 {% endif %}
                             </div>
                         </article>
                     </div>
                     {% else %}
                     <div class="col-12">
-                        <p class="text-body-secondary mb-0">Projects will appear here soon.</p>
+                        <p class="text-body-secondary mb-0">
+                            Projects will appear here soon.
+                        </p>
                     </div>
                     {% endfor %}
                 </div>
