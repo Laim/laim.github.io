@@ -96,17 +96,19 @@ layout: compress
 
 </head>
 <body class="mckl-site d-flex flex-column min-vh-100">
-    <a class="visually-hidden-focusable mckl-skip-link" href="#mckl-main">
-        Skip to content
-    </a>
+    <section class="mckl-wrapper">
+        <a class="visually-hidden-focusable mckl-skip-link" href="#mckl-main">
+            Skip to content
+        </a>
 
-    <!-- Jekyll: move into _navigation.html -->
-    {% include navigation.html %}
+        <!-- Jekyll: move into _navigation.html -->
+        {% include navigation.html %}
 
-    <main id="mckl-main" class="container mckl-container flex-grow-1 py-4 py-md-5">
-        {{ content }}
-    </main>
+        <main id="mckl-main" class="container mckl-container flex-grow-1 py-4 py-md-5">
+            {{ content }}
+        </main>
 
-    {% include footer.html %}
+        {% include footer.html %}
+    </section>
 </body>
 </html>

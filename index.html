@@ -31,6 +31,44 @@ layout: global
     </div>
 </section>
 
+    <div class="gls-nowplaying-container gls-toast-container mb-5 d-none" id="gls-nowplaying">
+        <div class="gls-toast rounded">
+            <div class="toast-header gls-toast-header rounded-5">
+                <img id="gls-game-cover-art" src="">
+
+                <div class="flex-grow-1">
+                    <div class="d-flex align-items-center gap-2 small mb-1 gls-currently-playing">
+                        <div class="gls-pulse-dot"></div>
+                        Currently Playing
+                    </div>
+
+                    <div class="fw-semibold">
+                        <a id="gls-game-name" class="mckl-elsewhere-link" href="">
+                            Loading...
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="small gls-text-muted-soft text-end">
+                    Session started<br>
+                    <span id="gls-game-start-time-tooltip"
+                          data-bs-toggle="tooltip"
+                          data-bs-placement="top"
+                          data-bs-html="false"
+                          data-utc="@currentGameStart"
+                          data-mode="replace"
+                          class="local-time">
+                        <span id="gls-game-start-time">
+                            Loading...
+                        </span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
 <div class="row g-4 g-lg-5">
     <div class="col-lg-7 mckl-column">
         <section aria-labelledby="mckl-blog-heading">
