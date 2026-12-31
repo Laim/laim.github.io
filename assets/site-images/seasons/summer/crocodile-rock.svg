@@ -1,1 +1,112 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 56'><path d='M18 52 L16 44 L24 38 L10 30 L7 22 L13 13 L21 12 L34 15 L52 17 L64 13 L72 15 L84 12 L102 14 L118 11 L136 13 L152 10 L168 12 L180 14 L180 52 Z' fill='#696354'/><path d='M18 52 L24 38 L46 37 L68 41 L92 39 L124 42 L156 40 L180 42 L180 52 Z' fill='#423e34'/><path d='M32 16 L48 18 L63 14 L71 17 L83 14 L102 16 L118 13 L136 15 L152 12 L168 14 L180 16 L180 26 L154 24 L126 27 L98 25 L76 23 L54 25 L34 21 Z' fill='#7b7463'/><path d='M28 24 Q42 20 55 25 Q46 32 32 31 Z' fill='#545e32' opacity='.75'/><path d='M92 25 Q110 21 126 27 Q114 35 94 33 Z' fill='#545e32' opacity='.75'/><path d='M138 20 Q158 17 176 23 Q165 32 142 30 Z' fill='#545e32' opacity='.7'/><circle cx='62' cy='18' r='1.6' fill='#b59438' opacity='.85'/><circle cx='66' cy='20' r='1.2' fill='#b59438' opacity='.85'/><circle cx='108' cy='18' r='1.5' fill='#b59438' opacity='.85'/><circle cx='146' cy='17' r='1.4' fill='#b59438' opacity='.85'/><ellipse cx='82' cy='26' rx='7' ry='5.2' fill='#d62828' transform='rotate(-8 82 26)'/><ellipse cx='82' cy='26' rx='4.3' ry='3.1' fill='#f7f7f5' transform='rotate(-8 82 26)'/><circle cx='81.5' cy='26' r='1.5' fill='#1a1a1a'/><path d='M18 14 L26 14.5 L24 19.5 L17 18.5 Z' fill='#d62828'/><ellipse cx='17.5' cy='14.5' rx='2.8' ry='2.1' fill='#1a1a1a'/><path d='M9 21 L22 20 L48 25 L62 29 L52 33 L26 32 L10 29 Z' fill='#26221c'/><path d='M10 28 L28 31 L56 32 L63 30 L56 35 L28 35 L11 31 Z' fill='#d62828'/><path d='M9 21 L25 19 L54 25 L63 29 L55 28 L25 22 L10 23 Z' fill='#d62828'/><path d='M18 24 L27 23 L25 27 L16 27 Z' fill='#d62828'/><path d='M12 22.5 L15 26 L18 22.5 L21 26 L24 22.8 L27 26.5 L30 23.2 L33 27 L36 24 L39 27.5 L42 24.8 L45 28 L48 25.8 L51 28.5 L54 26.8 L57 29.2 L54 26 L25 21 Z' fill='#f7f7f5'/><path d='M13 29 L16 26.5 L19 29.5 L22 27 L25 30 L28 27.5 L31 30.5 L34 28 L37 31 L40 28.5 L43 31.2 L46 28.8 L49 31.5 L52 29.2 L55 31.5 L52 32.5 L28 32 Z' fill='#f7f7f5'/><path d='M22 40 L48 41 L74 44 L106 41 L142 43 L178 41' fill='none' stroke='#302d26' stroke-width='1.5' stroke-linecap='round'/><path d='M96 31 L122 29 L148 32 L176 29' fill='none' stroke='#4d483d' stroke-width='1.3' stroke-linecap='round'/></svg>
+<svg height="56" inkscape:export-xdpi="96" inkscape:export-ydpi="96" style="fill:none;stroke:none;" version="1.1" viewBox="0 0 180 56" width="180" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:osb="http://www.openswatchbook.org/uri/2009/osb" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs/>
+    <sodipodi:namedview bordercolor="#666666" borderlayer="true" inkscape:document-units="px" inkscape:pagecheckerboard="true" pagecolor="#ffffff"/>
+    <metadata>
+        <rdf:RDF>
+            <cc:Work>
+                <dc:format>image/svg+xml</dc:format>
+                <dc:type rdf:resource="http://purl.org/dc/dcmitype/MovingImage"/>
+                <dc:title></dc:title>
+            </cc:Work>
+        </rdf:RDF>
+    </metadata>
+    <g id="Composition_52a846fea20340669c7fff8633590a7b" inkscape:groupmode="layer" inkscape:label="Composition">
+        <g id="Layer_a5a303e233994e0699438ae25640a99d" inkscape:groupmode="layer" inkscape:label="Layer" opacity="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+            <g fill="#696354" fill-opacity="1" id="Stroke_f2233bdf88734f01ab3fb490c2b8e4a3" inkscape:label="Group" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <path d="M 18,52 C 18,52 16,44 16,44 16,44 24,38 24,38 24,38 10,30 10,30 10,30 7,22 7,22 7,22 13,13 13,13 13,13 21,12 21,12 21,12 34,15 34,15 34,15 52,17 52,17 52,17 64,13 64,13 64,13 72,15 72,15 72,15 84,12 84,12 84,12 102,14 102,14 102,14 118,11 118,11 118,11 136,13 136,13 136,13 152,10 152,10 152,10 168,12 168,12 168,12 180,14 180,14 180,14 180,52 180,52 180,52 18,52 18,52 Z" sodipodi:nodetypes="ccccccccccccccccccc" style="stroke:none;"/>
+                <path d="M 18,52 C 18,52 16,44 16,44 16,44 24,38 24,38 24,38 10,30 10,30 10,30 7,22 7,22 7,22 13,13 13,13 13,13 21,12 21,12 21,12 34,15 34,15 34,15 52,17 52,17 52,17 64,13 64,13 64,13 72,15 72,15 72,15 84,12 84,12 84,12 102,14 102,14 102,14 118,11 118,11 118,11 136,13 136,13 136,13 152,10 152,10 152,10 168,12 168,12 168,12 180,14 180,14 180,14 180,52 180,52 180,52 18,52 18,52 Z" sodipodi:nodetypes="ccccccccccccccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#423e34" fill-opacity="1" id="Stroke_1eca006d33a24dae80ba2ce6348a1868" inkscape:label="Group" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <path d="M 18,52 C 18,52 24,38 24,38 24,38 46,37 46,37 46,37 68,41 68,41 68,41 92,39 92,39 92,39 124,42 124,42 124,42 156,40 156,40 156,40 180,42 180,42 180,42 180,52 180,52 180,52 18,52 18,52 Z" sodipodi:nodetypes="ccccccccc" style="stroke:none;"/>
+                <path d="M 18,52 C 18,52 24,38 24,38 24,38 46,37 46,37 46,37 68,41 68,41 68,41 92,39 92,39 92,39 124,42 124,42 124,42 156,40 156,40 156,40 180,42 180,42 180,42 180,52 180,52 180,52 18,52 18,52 Z" sodipodi:nodetypes="ccccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#7b7463" fill-opacity="1" id="Stroke_4e46c41c24d74f7f91b95427c24bcb64" inkscape:label="Group" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <path d="M 32,16 C 32,16 48,18 48,18 48,18 63,14 63,14 63,14 71,17 71,17 71,17 83,14 83,14 83,14 102,16 102,16 102,16 118,13 118,13 118,13 136,15 136,15 136,15 152,12 152,12 152,12 168,14 168,14 168,14 180,16 180,16 180,16 180,26 180,26 180,26 154,24 154,24 154,24 126,27 126,27 126,27 98,25 98,25 98,25 76,23 76,23 76,23 54,25 54,25 54,25 34,21 34,21 34,21 32,16 32,16 Z" sodipodi:nodetypes="cccccccccccccccccc" style="stroke:none;"/>
+                <path d="M 32,16 C 32,16 48,18 48,18 48,18 63,14 63,14 63,14 71,17 71,17 71,17 83,14 83,14 83,14 102,16 102,16 102,16 118,13 118,13 118,13 136,15 136,15 136,15 152,12 152,12 152,12 168,14 168,14 168,14 180,16 180,16 180,16 180,26 180,26 180,26 154,24 154,24 154,24 126,27 126,27 126,27 98,25 98,25 98,25 76,23 76,23 76,23 54,25 54,25 54,25 34,21 34,21 34,21 32,16 32,16 Z" sodipodi:nodetypes="cccccccccccccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#545e32" fill-opacity="1" id="Stroke_1531ec16d8ad4a78b8303fee57d237fc" inkscape:label="Group" opacity="0.75" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <path d="M 28,24 C 37.3333,21.3333 46.3333,21.6667 55,25 49,29.6667 41.3333,31.6667 32,31 32,31 28,24 28,24 Z" sodipodi:nodetypes="ccc" style="stroke:none;"/>
+                <path d="M 28,24 C 37.3333,21.3333 46.3333,21.6667 55,25 49,29.6667 41.3333,31.6667 32,31 32,31 28,24 28,24 Z" sodipodi:nodetypes="ccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#545e32" fill-opacity="1" id="Stroke_c4868bb566d74244b277fbc7991cecad" inkscape:label="Group" opacity="0.75" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <path d="M 92,25 C 104,22.3333 115.333,23 126,27 118,32.3333 107.333,34.3333 94,33 94,33 92,25 92,25 Z" sodipodi:nodetypes="ccc" style="stroke:none;"/>
+                <path d="M 92,25 C 104,22.3333 115.333,23 126,27 118,32.3333 107.333,34.3333 94,33 94,33 92,25 92,25 Z" sodipodi:nodetypes="ccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#545e32" fill-opacity="1" id="Stroke_82390bc46d0247cea6cd92e59707f5b2" inkscape:label="Group" opacity="0.699999988079071" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <path d="M 138,20 C 151.333,18 164,19 176,23 168.667,29 157.333,31.3333 142,30 142,30 138,20 138,20 Z" sodipodi:nodetypes="ccc" style="stroke:none;"/>
+                <path d="M 138,20 C 151.333,18 164,19 176,23 168.667,29 157.333,31.3333 142,30 142,30 138,20 138,20 Z" sodipodi:nodetypes="ccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#b59438" fill-opacity="1" id="Stroke_198c252bd7074e17a1c82c801ebb0a85" inkscape:label="Group" opacity="0.8500000238418579" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <ellipse cx="62" cy="18" rx="1.6" ry="1.6" style="stroke:none;"/>
+                <ellipse cx="62" cy="18" rx="1.6" ry="1.6" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#b59438" fill-opacity="1" id="Stroke_d8424cc99dfc41d9811e5e8f1e1ce920" inkscape:label="Group" opacity="0.8500000238418579" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <ellipse cx="66" cy="20" rx="1.2" ry="1.2" style="stroke:none;"/>
+                <ellipse cx="66" cy="20" rx="1.2" ry="1.2" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#b59438" fill-opacity="1" id="Stroke_a5949aee723a4e8ba1b440899cac4a5f" inkscape:label="Group" opacity="0.8500000238418579" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <ellipse cx="108" cy="18" rx="1.5" ry="1.5" style="stroke:none;"/>
+                <ellipse cx="108" cy="18" rx="1.5" ry="1.5" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#b59438" fill-opacity="1" id="Stroke_84176bb675c449ad9b19e45f2441f755" inkscape:label="Group" opacity="0.8500000238418579" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <ellipse cx="146" cy="17" rx="1.4" ry="1.4" style="stroke:none;"/>
+                <ellipse cx="146" cy="17" rx="1.4" ry="1.4" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#d62828" fill-opacity="1" id="Stroke_ce9822b713e24a2faa1f8ee44f7e7bf5" inkscape:label="Eye_Red" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(0.990268, -0.139173, 0.139173, 0.990268, -23.1875, 6.98633)">
+                <ellipse cx="82" cy="26" rx="7" ry="5.2" style="stroke:none;"/>
+                <ellipse cx="82" cy="26" rx="7" ry="5.2" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#f7f7f5" fill-opacity="1" id="Stroke_4081b0c91d5b4f4d851a0684e226652d" inkscape:label="Eye_White" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(0.990268, -0.139173, 0.139173, 0.990268, -2.82048, 11.6652)">
+                <ellipse cx="62.6145" cy="18.6126" rx="4.3" ry="3.1" style="stroke:none;"/>
+                <ellipse cx="62.6145" cy="18.6126" rx="4.3" ry="3.1" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#1a1a1a" fill-opacity="1" id="Stroke_280276997a3d417d8b0ac7bfd734f2e5" inkscape:label="Eye_Black" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, -20.2712, -4.47905)">
+                <ellipse cx="81.5" cy="26" rx="1.5" ry="1.5" style="stroke:none;"/>
+                <ellipse cx="81.5" cy="26" rx="1.5" ry="1.5" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#000000" fill-opacity="1" id="Stroke_aa3b7979c21f463f88703777b4ef23e8" inkscape:label="Group" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, -3.44828, -0.344828)">
+                <path d="M 18,14 C 18,14 26,14.5 26,14.5 26,14.5 24,19.5 24,19.5 24,19.5 17,18.5 17,18.5 17,18.5 18,14 18,14 Z" sodipodi:nodetypes="cccc" style="stroke:none;"/>
+                <path d="M 18,14 C 18,14 26,14.5 26,14.5 26,14.5 24,19.5 24,19.5 24,19.5 17,18.5 17,18.5 17,18.5 18,14 18,14 Z" sodipodi:nodetypes="cccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#d62828" fill-opacity="1" id="Stroke_f2601a7f922c4eaabf1b634b25f95d8f" inkscape:label="Group" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1.00775, 0, 0, 1, -0.200528, 1.7719)">
+                <ellipse cx="17.5" cy="14.5" rx="2.8" ry="2.1" style="stroke:none;"/>
+                <ellipse cx="17.5" cy="14.5" rx="2.8" ry="2.1" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#26221c" fill-opacity="1" id="Stroke_6585811f35904d0a92a46267d818530a" inkscape:label="Mouth" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1.00357, 0, 0, 1.01687, 0.461758, 3.6357)">
+                <path d="M 9,21 C 9,21 22,20 22,20 22,20 59.6179,27.4408 59.6179,27.4408 59.6179,27.4408 62,29 62,29 62,29 54.6457,33.2838 54.6457,33.2838 54.6457,33.2838 25.9425,32.6811 25.9425,32.6811 25.9425,32.6811 10,29 10,29 10,29 9,21 9,21 Z" sodipodi:nodetypes="ccccccc" style="stroke:none;"/>
+                <path d="M 9,21 C 9,21 22,20 22,20 22,20 59.6179,27.4408 59.6179,27.4408 59.6179,27.4408 62,29 62,29 62,29 54.6457,33.2838 54.6457,33.2838 54.6457,33.2838 25.9425,32.6811 25.9425,32.6811 25.9425,32.6811 10,29 10,29 10,29 9,21 9,21 Z" sodipodi:nodetypes="ccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#d62828" fill-opacity="1" id="Stroke_af38bed22cd54141a7804bce43c50f56" inkscape:label="Mouth" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 3.57798)">
+                <path d="M 10,28 C 10,28 28,31 28,31 28,31 56,32 56,32 56,32 63,30 63,30 63,30 56,35 56,35 56,35 28,35 28,35 28,35 11,31 11,31 11,31 10,28 10,28 Z" sodipodi:nodetypes="ccccccc" style="stroke:none;"/>
+                <path d="M 10,28 C 10,28 28,31 28,31 28,31 56,32 56,32 56,32 63,30 63,30 63,30 56,35 56,35 56,35 28,35 28,35 28,35 11,31 11,31 11,31 10,28 10,28 Z" sodipodi:nodetypes="ccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#000000" fill-opacity="1" id="Stroke_0c29441609f9477991f395f5829cb1ce" inkscape:label="Mouth_TopShadow" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0.0721497, 2.71218)">
+                <path d="M 8.95352,21.8444 C 8.95352,21.8444 25,19 25,19 25,19 54,25 54,25 54,25 62.9283,29.8578 62.9283,29.8578 62.9283,29.8578 55,28 55,28 55,28 25,22 25,22 25,22 10,23 10,23 10,23 8.95352,21.8444 8.95352,21.8444 Z" sodipodi:nodetypes="ccccccc" style="stroke:none;"/>
+                <path d="M 8.95352,21.8444 C 8.95352,21.8444 25,19 25,19 25,19 54,25 54,25 54,25 62.9283,29.8578 62.9283,29.8578 62.9283,29.8578 55,28 55,28 55,28 25,22 25,22 25,22 10,23 10,23 10,23 8.95352,21.8444 8.95352,21.8444 Z" sodipodi:nodetypes="ccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#d62828" fill-opacity="1" id="Stroke_83ca9a73ebda4c16a6c0bcc42fa0abe0" inkscape:label="Mouth" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 3.57798)">
+                <path d="M 9,21 C 9,21 25,19 25,19 25,19 54,25 54,25 54,25 63,29 63,29 63,29 55,28 55,28 55,28 25,22 25,22 25,22 10,23 10,23 10,23 9,21 9,21 Z" sodipodi:nodetypes="ccccccc" style="stroke:none;"/>
+                <path d="M 9,21 C 9,21 25,19 25,19 25,19 54,25 54,25 54,25 63,29 63,29 63,29 55,28 55,28 55,28 25,22 25,22 25,22 10,23 10,23 10,23 9,21 9,21 Z" sodipodi:nodetypes="ccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#d62828" fill-opacity="1" id="Stroke_0be7e481f9684f3eb940c2696ad7818f" inkscape:label="Mouth" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, -6.68971, 3.97427)">
+                <path d="M 16.6147,24.6926 C 16.7958,23.1584 24.8589,26.9078 26.4805,23.6349 26.4805,23.6349 25,27 25,27 19.818,26.4825 20.0249,26.1162 16.7806,25.9033 16.7806,25.9033 16.6147,24.6926 16.6147,24.6926 Z" sodipodi:nodetypes="cccc" style="stroke:none;"/>
+                <path d="M 16.6147,24.6926 C 16.7958,23.1584 24.8589,26.9078 26.4805,23.6349 26.4805,23.6349 25,27 25,27 19.818,26.4825 20.0249,26.1162 16.7806,25.9033 16.7806,25.9033 16.6147,24.6926 16.6147,24.6926 Z" sodipodi:nodetypes="cccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#f7f7f5" fill-opacity="1" id="Stroke_c9505e49ea5f4e8abe2c24df3e0a01d5" inkscape:label="Mouth" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 3.57798)">
+                <path d="M 12,22.5 C 12,22.5 15,26 15,26 15,26 18,22.5 18,22.5 18,22.5 21,26 21,26 21,26 24,22.8 24,22.8 24,22.8 27,26.5 27,26.5 27,26.5 30,23.2 30,23.2 30,23.2 33,27 33,27 33,27 36,24 36,24 36,24 39,27.5 39,27.5 39,27.5 42,24.8 42,24.8 42,24.8 45,28 45,28 45,28 48,25.8 48,25.8 48,25.8 51,28.5 51,28.5 51,28.5 54,26.8 54,26.8 54,26.8 57,29.2 57,29.2 57,29.2 54,26 54,26 54,26 25,21 25,21 25,21 12,22.5 12,22.5 Z" sodipodi:nodetypes="cccccccccccccccccc" style="stroke:none;"/>
+                <path d="M 12,22.5 C 12,22.5 15,26 15,26 15,26 18,22.5 18,22.5 18,22.5 21,26 21,26 21,26 24,22.8 24,22.8 24,22.8 27,26.5 27,26.5 27,26.5 30,23.2 30,23.2 30,23.2 33,27 33,27 33,27 36,24 36,24 36,24 39,27.5 39,27.5 39,27.5 42,24.8 42,24.8 42,24.8 45,28 45,28 45,28 48,25.8 48,25.8 48,25.8 51,28.5 51,28.5 51,28.5 54,26.8 54,26.8 54,26.8 57,29.2 57,29.2 57,29.2 54,26 54,26 54,26 25,21 25,21 25,21 12,22.5 12,22.5 Z" sodipodi:nodetypes="cccccccccccccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g fill="#f7f7f5" fill-opacity="1" id="Stroke_5e0c6c18adc64991b7de96af40dc40f3" inkscape:label="Mouth" opacity="1" stroke="#00000000" stroke-opacity="1" stroke-width="1" transform="matrix(1, 0, 0, 1, 0, 3.57798)">
+                <path d="M 13,29 C 13,29 16,26.5 16,26.5 16,26.5 19,29.5 19,29.5 19,29.5 22,27 22,27 22,27 25,30 25,30 25,30 28,27.5 28,27.5 28,27.5 31,30.5 31,30.5 31,30.5 34,28 34,28 34,28 37,31 37,31 37,31 40,28.5 40,28.5 40,28.5 43,31.2 43,31.2 43,31.2 46,28.8 46,28.8 46,28.8 49,31.5 49,31.5 49,31.5 52,29.2 52,29.2 52,29.2 55,31.5 55,31.5 55,31.5 52,32.5 52,32.5 52,32.5 28,32 28,32 28,32 13,29 13,29 Z" sodipodi:nodetypes="ccccccccccccccccc" style="stroke:none;"/>
+                <path d="M 13,29 C 13,29 16,26.5 16,26.5 16,26.5 19,29.5 19,29.5 19,29.5 22,27 22,27 22,27 25,30 25,30 25,30 28,27.5 28,27.5 28,27.5 31,30.5 31,30.5 31,30.5 34,28 34,28 34,28 37,31 37,31 37,31 40,28.5 40,28.5 40,28.5 43,31.2 43,31.2 43,31.2 46,28.8 46,28.8 46,28.8 49,31.5 49,31.5 49,31.5 52,29.2 52,29.2 52,29.2 55,31.5 55,31.5 55,31.5 52,32.5 52,32.5 52,32.5 28,32 28,32 28,32 13,29 13,29 Z" sodipodi:nodetypes="ccccccccccccccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g id="Stroke_2348d2b8db5d435686712756d0207266" inkscape:label="Group" opacity="1" stroke="#302d26" stroke-opacity="1" stroke-width="1.5" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <path d="M 22,40 C 22,40 48,41 48,41 48,41 74,44 74,44 74,44 106,41 106,41 106,41 142,43 142,43 142,43 178,41 178,41" sodipodi:nodetypes="cccccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+            <g id="Stroke_a6f12c5babfa4fb0963e8b23456f97f8" inkscape:label="Group" opacity="1" stroke="#4d483d" stroke-opacity="1" stroke-width="1.2999999523162842" transform="matrix(1, 0, 0, 1, 0, 0)">
+                <path d="M 96,31 C 96,31 122,29 122,29 122,29 148,32 148,32 148,32 176,29 176,29" sodipodi:nodetypes="cccc" style="fill:none;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;"/>
+            </g>
+        </g>
+    </g>
+</svg>
