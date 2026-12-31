@@ -30,7 +30,7 @@ layout: global
                                 <p class="small text-body-secondary mb-1">
                                     <time datetime="{{ post.date }}">{{ post.date | date_to_string }}</time>
                                     &middot; 
-                                    <a class="mckl-entry-link" href="/category/{{ post.category | downcase }}">
+                                    <a class="mckl-entry-link" href="/category/{{ post.category | slugify }}">
                                         {{ post.category }}
                                     </a>
                                 </p>
